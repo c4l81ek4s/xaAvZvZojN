@@ -1,0 +1,17 @@
+```python
+import random
+
+answers = ['Yes', 'No', 'Maybe', 'Definitely', 'Not sure']
+random_answer = random.choice(answers)
+
+if random_answer == 'Yes':
+    print("You should go for it!")
+elif random_answer == 'No':
+    print("Maybe it's not the right time.")
+elif random_answer == 'Maybe':
+    print("Consider your options carefully.")
+elif random_answer == 'Definitely':
+    print("There's no doubt about it!")
+else:
+    print("Take some time to think about it.")
+```
